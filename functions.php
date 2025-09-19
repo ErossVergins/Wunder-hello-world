@@ -63,3 +63,23 @@ register_post_type('project', array(
     'has_archive' => true,   // ✅ must be true
     'rewrite' => array('slug' => 'projects')
 ));
+
+function helloworld_widgets_init() {
+    register_sidebar(array(
+        'name'          => __('Footer Column 1', 'helloworld'),
+        'id'            => 'footer-1',
+        'before_widget' => '<div class="mb-4">',
+        'after_widget'  => '</div>',
+        'before_title'  => '<h3 class="text-lg font-semibold mb-2">',
+        'after_title'   => '</h3>',
+    ));
+    register_sidebar(array(
+        'name'          => __('Footer Column 2', 'helloworld'),
+        'id'            => 'footer-2',
+        'before_widget' => '<div class="mb-4">',
+        'after_widget'  => '</div>',
+        'before_title'  => '<h3 class="text-lg font-semibold mb-2">',
+        'after_title'   => '</h3>',
+    ));
+}
+add_action('widgets_init', 'helloworld_widgets_init');
