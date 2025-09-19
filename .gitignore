@@ -1,0 +1,20 @@
+# Ignore WordPress core files
+wp-admin/
+wp-includes/
+wp-config.php
+
+# Ignore uploads
+wp-content/uploads/
+
+# Ignore DDEV or other local setup files
+.ddev/
+.vscode/
+.idea/
+
+# Ignore OS / system files
+.DS_Store
+Thumbs.db
+
+# Ignore node_modules or build files if any
+node_modules/
+dist/
